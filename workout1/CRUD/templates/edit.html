@@ -1,0 +1,12 @@
+ <form action="{%url 'editrecord' x.id%}" method="post">
+        {% csrf_token %}
+        <div class="mb-3">
+            <label for="firstname" class="form-label">Firstname</label>
+            <input type="text" class="form-control" id="editfirstname" name="editfirstname" value="{{ x.firstname }}">
+        </div>
+        <div class="mb-3">
+            <label for="lastname" class="form-label">Lastname</label>
+            <input type="text" class="form-control" id="editlastname" name="editlastname" value="{{ x.lastname }}">
+        </div>
+        <button type="submit" class="btn btn-primary">Save changes</button>
+        </form>
